@@ -1,0 +1,18 @@
+from random import randint
+
+# Generate a random number between 1 and 10
+random_number = randint(1, 10)
+
+if random_number % 2 == 0:
+    print("The random number is even")
+else:
+    print("The random number is odd")
+
+for i in range(random_number):
+    print("This is line", i+1)
+
+while random_number > 0:
+    random_number -= 1
+    print("Counting down:", random_number)
+
+print("The random number is:", random_number)
